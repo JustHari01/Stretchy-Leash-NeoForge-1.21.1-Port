@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="stretchyleash"
+version="2.1.2-alpha.1"
+displayName="Stretchy Leash (Unofficial NeoForge Port)"
+authors="Estecka; unofficial adaptation by Hari_Porter"
+displayURL="https://modrinth.com/mod/stretchy-leash/version/B1M87VaN"
+description="Unofficial AI-assisted port. Overstretched leads warn and can still snap after their continuous grace interval. Native sounds and lead items remain unchanged."
+[[dependencies.stretchyleash]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.stretchyleash]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[mixins]]
+config="stretchy-leash.mixins.json"

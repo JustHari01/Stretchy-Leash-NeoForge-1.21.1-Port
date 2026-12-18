@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.hariporter.stretchyleash.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LeashableMixin",
+    "LeashDataMixin",
+    "StepMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
